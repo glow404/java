@@ -1,0 +1,113 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< com.macro.mall:mall-search >---------------------
+[INFO] Building mall-search 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.5.14:run (default-cli) > test-compile @ mall-search >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ mall-search ---
+[INFO] Copying 3 resources from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ mall-search ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ mall-search ---
+[INFO] skip non existing resourceDirectory C:\Users\ZYH\Desktop\backend\project\mall-swarm-master\mall-search\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ mall-search ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:3.5.14:run (default-cli) < test-compile @ mall-search <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.5.14:run (default-cli) @ mall-search ---
+[INFO] Attaching agents: []
+01:05:37.497 [main] INFO com.alibaba.nacos.plugin.auth.spi.client.ClientAuthPluginManager -- [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.impl.NacosClientAuthServiceImpl success.
+01:05:37.497 [main] INFO com.alibaba.nacos.plugin.auth.spi.client.ClientAuthPluginManager -- [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.ram.RamClientAuthServiceImpl success.
+01:05:38.919 [main] INFO com.alibaba.nacos.common.ability.AbstractAbilityControlManager -- Ready to get current node abilities...
+01:05:38.921 [main] INFO com.alibaba.nacos.common.ability.AbstractAbilityControlManager -- Ready to initialize current node abilities, support modes: [SDK_CLIENT]
+01:05:38.922 [main] INFO com.alibaba.nacos.common.ability.AbstractAbilityControlManager -- Initialize current abilities finish...
+01:05:38.922 [main] INFO com.alibaba.nacos.common.ability.discover.NacosAbilityManagerHolder -- [AbilityControlManager] Successfully initialize AbilityControlManager
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.14)
+
+2026-11-23T01:05:39.724+08:00  INFO 31708 --- [mall-search] [           main] c.m.mall.search.MallSearchApplication    : Starting MallSearchApplication using Java 17.0.1 with PID 31708 (C:\Users\ZYH\Desktop\backend\project\mall-swarm-master\mall-search\target\classes started by ZYH in C:\Users\ZYH\Desktop\backend\project\mall-swarm-master\mall-search)
+2026-11-23T01:05:39.725+08:00 DEBUG 31708 --- [mall-search] [           main] c.m.mall.search.MallSearchApplication    : Running with Spring Boot v3.5.14, Spring v6.2.18
+2026-11-23T01:05:39.726+08:00  INFO 31708 --- [mall-search] [           main] c.m.mall.search.MallSearchApplication    : The following 1 profile is active: "dev"
+2026-11-23T01:05:39.766+08:00  INFO 31708 --- [mall-search] [           main] c.a.c.n.c.NacosConfigDataLoader          : [Nacos Config] Load config[dataId=mall-search-dev.yaml, group=DEFAULT_GROUP] success
+2026-11-23T01:05:40.988+08:00  INFO 31708 --- [mall-search] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Elasticsearch repositories in DEFAULT mode.
+2026-11-23T01:05:41.131+08:00  INFO 31708 --- [mall-search] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 135 ms. Found 1 Elasticsearch repository interface.
+2026-11-23T01:05:41.138+08:00  INFO 31708 --- [mall-search] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Reactive Elasticsearch repositories in DEFAULT mode.
+2026-11-23T01:05:41.144+08:00  INFO 31708 --- [mall-search] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 3 ms. Found 0 Reactive Elasticsearch repository interfaces.
+2026-11-23T01:05:41.364+08:00  INFO 31708 --- [mall-search] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=d4aaa564-186e-38a8-a002-f8332f58bfe6
+2026-11-23T01:05:41.790+08:00  INFO 31708 --- [mall-search] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-11-23T01:05:41.808+08:00  INFO 31708 --- [mall-search] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-23T01:05:41.808+08:00  INFO 31708 --- [mall-search] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-11-23T01:05:41.935+08:00  INFO 31708 --- [mall-search] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-11-23T01:05:41.936+08:00  INFO 31708 --- [mall-search] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2166 ms
+2026-11-23T01:05:42.131+08:00  INFO 31708 --- [mall-search] [           main] c.a.d.s.b.a.DruidDataSourceAutoConfigure : Init DruidDataSource
+2026-11-23T01:05:42.853+08:00  INFO 31708 --- [mall-search] [           main] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2026-11-23T01:05:47.012+08:00  WARN 31708 --- [mall-search] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-11-23T01:05:47.018+08:00  INFO 31708 --- [mall-search] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 18 endpoints beneath base path '/actuator'
+2026-11-23T01:05:47.149+08:00  INFO 31708 --- [mall-search] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2026-11-23T01:05:47.157+08:00  INFO 31708 --- [mall-search] [           main] com.alibaba.nacos.client.naming          : Nacos client key init properties: 
+	serverAddr=localhost:8848
+
+2026-11-23T01:05:47.159+08:00  INFO 31708 --- [mall-search] [           main] com.alibaba.nacos.client.naming          : initializer namespace from ans.namespace attribute : null
+2026-11-23T01:05:47.160+08:00  INFO 31708 --- [mall-search] [           main] com.alibaba.nacos.client.naming          : initializer namespace from ALIBABA_ALIWARE_NAMESPACE attribute :null
+2026-11-23T01:05:47.160+08:00  INFO 31708 --- [mall-search] [           main] com.alibaba.nacos.client.naming          : initializer namespace from namespace attribute :null
+2026-11-23T01:05:47.170+08:00  INFO 31708 --- [mall-search] [           main] com.alibaba.nacos.client.naming          : FailoverDataSource type is class com.alibaba.nacos.client.naming.backups.datasource.DiskFailoverDataSource
+2026-11-23T01:05:47.176+08:00  INFO 31708 --- [mall-search] [           main] c.a.n.c.a.AbstractServerListManager      : Load and match ServerListProvider com.alibaba.nacos.client.address.EndpointServerListProvider, match result: false
+2026-11-23T01:05:47.177+08:00  INFO 31708 --- [mall-search] [           main] c.a.n.c.a.AbstractServerListManager      : Load and match ServerListProvider com.alibaba.nacos.client.address.PropertiesListProvider, match result: true
+2026-11-23T01:05:47.177+08:00  INFO 31708 --- [mall-search] [           main] c.a.n.c.a.AbstractServerListManager      : Will use com.alibaba.nacos.client.address.PropertiesListProvider as ServerListProvider
+2026-11-23T01:05:47.178+08:00  INFO 31708 --- [mall-search] [           main] c.a.n.p.a.s.c.ClientAuthPluginManager    : [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.impl.NacosClientAuthServiceImpl success.
+2026-11-23T01:05:47.178+08:00  INFO 31708 --- [mall-search] [           main] c.a.n.p.a.s.c.ClientAuthPluginManager    : [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.ram.RamClientAuthServiceImpl success.
+2026-11-23T01:05:47.191+08:00  INFO 31708 --- [mall-search] [           main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of c3af5713-fd73-4671-a1ae-26c6dddec071
+2026-11-23T01:05:47.195+08:00  INFO 31708 --- [mall-search] [           main] com.alibaba.nacos.client.naming          : Create naming rpc client for uuid->c3af5713-fd73-4671-a1ae-26c6dddec071
+2026-11-23T01:05:47.195+08:00  INFO 31708 --- [mall-search] [           main] com.alibaba.nacos.common.remote.client   : [c3af5713-fd73-4671-a1ae-26c6dddec071] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.NamingServerListManager
+2026-11-23T01:05:47.195+08:00  INFO 31708 --- [mall-search] [           main] com.alibaba.nacos.common.remote.client   : [c3af5713-fd73-4671-a1ae-26c6dddec071] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2026-11-23T01:05:47.196+08:00  INFO 31708 --- [mall-search] [           main] com.alibaba.nacos.common.remote.client   : [c3af5713-fd73-4671-a1ae-26c6dddec071] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2026-11-23T01:05:47.196+08:00  INFO 31708 --- [mall-search] [           main] com.alibaba.nacos.common.remote.client   : [c3af5713-fd73-4671-a1ae-26c6dddec071] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingFuzzyWatchNotifyRequestHandler
+2026-11-23T01:05:47.198+08:00  INFO 31708 --- [mall-search] [           main] com.alibaba.nacos.common.remote.client   : [c3af5713-fd73-4671-a1ae-26c6dddec071] Try to connect to server on start up, server: {serverIp = 'localhost', server main port = 8848}
+2026-11-23T01:05:47.198+08:00  INFO 31708 --- [mall-search] [           main] c.a.n.c.remote.client.grpc.GrpcClient    : grpc client connection server: localhost ip, serverPort: 9848, grpcTslConfig: {"enableTls":false,"mutualAuthEnable":false,"trustAll":true}
+2026-11-23T01:05:47.221+08:00  INFO 31708 --- [mall-search] [           main] com.alibaba.nacos.common.remote.client   : [c3af5713-fd73-4671-a1ae-26c6dddec071] Success to connect to server [localhost:8848] on start up, connectionId = 1795367147206_172.17.0.1_53386
+2026-11-23T01:05:47.221+08:00  INFO 31708 --- [mall-search] [           main] com.alibaba.nacos.common.remote.client   : [c3af5713-fd73-4671-a1ae-26c6dddec071] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2026-11-23T01:05:47.221+08:00  INFO 31708 --- [mall-search] [remote.worker.0] com.alibaba.nacos.common.remote.client   : [c3af5713-fd73-4671-a1ae-26c6dddec071] Notify connected event to listeners.
+2026-11-23T01:05:47.221+08:00  INFO 31708 --- [mall-search] [           main] com.alibaba.nacos.common.remote.client   : [c3af5713-fd73-4671-a1ae-26c6dddec071] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$478/0x0000000800fd9f70
+2026-11-23T01:05:47.221+08:00  INFO 31708 --- [mall-search] [remote.worker.0] com.alibaba.nacos.client.naming          : Grpc connection connect
+2026-11-23T01:05:47.223+08:00  INFO 31708 --- [mall-search] [           main] com.alibaba.nacos.client.naming          : [REGISTER-SERVICE] public registering service mall-search with instance Instance{instanceId='null', ip='198.18.0.1', port=8081, weight=1.0, healthy=true, enabled=true, ephemeral=true, clusterName='', serviceName='null', metadata={IPv6=null, preserved.register.source=SPRING_CLOUD}}
+2026-11-23T01:05:47.241+08:00  INFO 31708 --- [mall-search] [           main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP mall-search 198.18.0.1:8081 register finished
+2026-11-23T01:05:47.807+08:00  INFO 31708 --- [mall-search] [           main] c.m.mall.search.MallSearchApplication    : Started MallSearchApplication in 11.008 seconds (process running for 11.707)
+2026-11-23T01:05:47.817+08:00  INFO 31708 --- [mall-search] [           main] c.a.nacos.client.config.impl.CacheData   : config listener notify warn timeout millis use default 60000 millis 
+2026-11-23T01:05:47.818+08:00  INFO 31708 --- [mall-search] [           main] c.a.nacos.client.config.impl.CacheData   : nacos.cache.data.init.snapshot = true 
+2026-11-23T01:05:47.822+08:00  INFO 31708 --- [mall-search] [           main] c.a.n.client.config.impl.ClientWorker    : [Config-fixed-public-localhost_8848] [subscribe] mall-search-dev.yaml+DEFAULT_GROUP+public
+2026-11-23T01:05:47.832+08:00  INFO 31708 --- [mall-search] [           main] c.a.nacos.client.config.impl.CacheData   : [Config-fixed-public-localhost_8848] [add-listener] ok, tenant=public, dataId=mall-search-dev.yaml, group=DEFAULT_GROUP, cnt=1
+2026-11-23T01:05:47.832+08:00  INFO 31708 --- [mall-search] [           main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=mall-search-dev.yaml, group=DEFAULT_GROUP
+2026-11-23T01:05:55.801+08:00  INFO 31708 --- [mall-search] [nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-23T01:05:55.801+08:00  INFO 31708 --- [mall-search] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-23T01:05:55.802+08:00  INFO 31708 --- [mall-search] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-11-23T01:06:26.621+08:00  INFO 31708 --- [mall-search] [nio-8081-exec-5] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 209 ms
+2026-11-23T01:07:08.995+08:00  INFO 31708 --- [mall-search] [nio-8081-exec-1] c.m.m.s.s.impl.EsProductServiceImpl      : DSL:Query: {"function_score":{"functions":[{"filter":{"match":{"name":{"query":"phone"}}},"weight":10.0},{"filter":{"match":{"subTitle":{"query":"phone"}}},"weight":5.0},{"filter":{"match":{"keywords":{"query":"phone"}}},"weight":2.0}],"min_score":2.0,"score_mode":"sum"}}
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  03:13 min
+[INFO] Finished at: 2026-11-23T01:08:43+08:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.5.14:run (default-cli) on project mall-search: Process terminated with exit code: 1 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException

@@ -11,11 +11,12 @@ spring:
     url: jdbc:mysql://${sky.datasource.host}:${sky.datasource.port}/${sky.datasource.database}?serverTimezone=Asia/Shanghai&useUnicode=true&characterEncoding=utf-8&zeroDateTimeBehavior=convertToNull&useSSL=false&allowPublicKeyRetrieval=true
     username: ${sky.datasource.username}
     password: ${sky.datasource.password}
-  redis:
-    host: ${sky.redis.host}
-    port: ${sky.redis.port}
-    password: ${sky.redis.password}
-    database: ${sky.redis.database} #默认数据库是0，可不配置
+  data:
+    redis:
+      host: ${sky.redis.host}
+      port: ${sky.redis.port}
+      password: ${sky.redis.password}
+      database: ${sky.redis.database}
 
 mybatis:
   #mapper配置文件
@@ -52,15 +53,15 @@ sky:
     # 设置上传文件大小限制
     max-size: 10485760
   wechat:
-    appid: ${sky.wx.app-id}
-    secret: ${sky.wx.app-secret}
-    mchid: ${sky.wx.mch-id}
-    mchSerialNo: ${sky.wx.mcg-serial-no}
-    privateKeyFilePath: ${sky.wx.private-key-path}
-    apiV3Key: ${sky.wx.api-v3-key}
-    weChatPayCertFilePath: ${sky.wx.wechat-pay-cert-path}
-    notifyUrl: ${sky.wx.notify-url}
-    refundNotifyUrl: ${sky.wx.refund-notify-url}
+    appid: ${sky.wechat.appid}
+    secret: ${sky.wechat.secret}
+    mchid: ${sky.wechat.mchid}
+    mchSerialNo: ${sky.wechat.mchSerialNo}
+    privateKeyFilePath: ${sky.wechat.privateKeyFilePath}
+    apiV3Key: ${sky.wechat.apiV3Key}
+    weChatPayCertFilePath: ${sky.wechat.weChatPayCertFilePath}
+    notifyUrl: ${sky.wechat.notifyUrl}
+    refundNotifyUrl: ${sky.wechat.refundNotifyUrl}
   shop:
     address: ${sky.shop.address}
   baidu:

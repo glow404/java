@@ -1,0 +1,261 @@
+# mall-swarm 全栈编排：6 个中间件 + 5 个 Java 服务
+# 服务名刻意对齐 config/*/*-prod.yaml 里的主机名：db / redis / mongo / rabbit / es / nacos-registry
+# 启动：docker compose -f deploy/docker-compose.yml up -d
+# 重建应用：docker compose -f deploy/docker-compose.yml up -d --build mall-admin mall-portal mall-search mall-gateway mall-auth
+# 容器名统一为 mall-<服务名>，避免 compose 默认的 <项目名>-<服务名>-1 出现 mall-mall-admin-1 这类重复前缀
+
+name: mall
+
+x-app: &app
+  restart: unless-stopped
+  environment:
+    TZ: Asia/Shanghai
+    SPRING_PROFILES_ACTIVE: prod
+    JAVA_TOOL_OPTIONS: "-Dfile.encoding=UTF-8 -Duser.timezone=Asia/Shanghai"
+  networks:
+    - mall-net
+
+services:
+  db:
+    image: mysql:5.7
+    container_name: mall-db
+    restart: unless-stopped
+    command: mysqld --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_ROOT_HOST: "%"
+      TZ: Asia/Shanghai
+    ports:
+      - "3307:3306"
+    volumes:
+      - db-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -proot --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 30s
+    networks:
+      - mall-net
+
+  redis:
+    image: redis:7
+    container_name: mall-redis
+    restart: unless-stopped
+    command: redis-server --appendonly yes
+    ports:
+      - "6380:6379"
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    networks:
+      - mall-net
+
+  mongo:
+    image: mongo:4
+    container_name: mall-mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+      # 数据卷为空时由官方 entrypoint 自动执行，用于首次部署补齐 mall-port 的集合与示例数据
+      - ./mongo/init.js:/docker-entrypoint-initdb.d/init.js:ro
+    healthcheck:
+      test: ["CMD-SHELL", "mongo --quiet --eval \"db.adminCommand('ping').ok\" | grep 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 20
+      start_period: 20s
+    networks:
+      - mall-net
+
+  rabbit:
+    image: rabbitmq:3.9.11-management
+    container_name: mall-rabbit
+    restart: unless-stopped
+    environment:
+      RABBITMQ_DEFAULT_USER: mall
+      RABBITMQ_DEFAULT_PASS: mall
+      RABBITMQ_DEFAULT_VHOST: /mall
+      TZ: Asia/Shanghai
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    volumes:
+      - rabbit-data:/var/lib/rabbitmq
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      interval: 10s
+      timeout: 10s
+      retries: 20
+      start_period: 40s
+    networks:
+      - mall-net
+
+  es:
+    build:
+      context: ./es
+      dockerfile: Dockerfile
+    image: mall/elasticsearch-ik:7.17.3
+    container_name: mall-es
+    restart: unless-stopped
+    environment:
+      discovery.type: single-node
+      ES_JAVA_OPTS: "-Xms512m -Xmx512m"
+      xpack.security.enabled: "false"
+      TZ: Asia/Shanghai
+    ports:
+      - "9200:9200"
+    volumes:
+      - es-data:/usr/share/elasticsearch/data
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:9200/_cluster/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 60s
+    networks:
+      - mall-net
+
+  nacos-registry:
+    image: nacos/nacos-server:v3.0.3
+    container_name: mall-nacos
+    restart: unless-stopped
+    environment:
+      MODE: standalone
+      PREFER_HOST_MODE: ip
+      NACOS_AUTH_ENABLE: "false"
+      # 必须是 base64 编码、且解码后不少于 32 字节，否则 Nacos 启动即失败
+      NACOS_AUTH_TOKEN: bWFsbC1zd2FybS1sb2NhbC1kZXYtc2VjcmV0LWtleS1wbGVhc2UtY2hhbmdl
+      NACOS_AUTH_IDENTITY_KEY: serverIdentity
+      NACOS_AUTH_IDENTITY_VALUE: security
+      JVM_XMS: 512m
+      JVM_XMX: 512m
+      JVM_XMN: 256m
+      TZ: Asia/Shanghai
+    ports:
+      - "8848:8848"
+      - "9848:9848"
+      - "9849:9849"
+      - "8849:8080"
+    volumes:
+      - nacos-data:/home/nacos/data
+    healthcheck:
+      # Nacos 3.x 已移除 v1/console/health/readiness（返回 410），改用注册接口探活
+      test: ["CMD-SHELL", "curl -sf 'http://127.0.0.1:8848/nacos/v1/ns/service/list?pageNo=1&pageSize=1' || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 40
+      start_period: 60s
+    networks:
+      - mall-net
+
+  mall-admin:
+    <<: *app
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+      args:
+        JAR_FILE: mall-admin/target/mall-admin-1.0-SNAPSHOT.jar
+    image: mall/mall-admin:1.0-SNAPSHOT
+    container_name: mall-admin
+    ports:
+      - "8080:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      nacos-registry:
+        condition: service_healthy
+
+  mall-portal:
+    <<: *app
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+      args:
+        JAR_FILE: mall-portal/target/mall-portal-1.0-SNAPSHOT.jar
+    image: mall/mall-portal:1.0-SNAPSHOT
+    container_name: mall-portal
+    ports:
+      - "8085:8085"
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      mongo:
+        condition: service_healthy
+      rabbit:
+        condition: service_healthy
+      nacos-registry:
+        condition: service_healthy
+
+  mall-search:
+    <<: *app
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+      args:
+        JAR_FILE: mall-search/target/mall-search-1.0-SNAPSHOT.jar
+    image: mall/mall-search:1.0-SNAPSHOT
+    container_name: mall-search
+    ports:
+      - "8081:8081"
+    depends_on:
+      db:
+        condition: service_healthy
+      es:
+        condition: service_healthy
+      nacos-registry:
+        condition: service_healthy
+
+  mall-gateway:
+    <<: *app
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+      args:
+        JAR_FILE: mall-gateway/target/mall-gateway-1.0-SNAPSHOT.jar
+    image: mall/mall-gateway:1.0-SNAPSHOT
+    container_name: mall-gateway
+    ports:
+      - "8201:8201"
+    depends_on:
+      redis:
+        condition: service_healthy
+      nacos-registry:
+        condition: service_healthy
+
+  mall-auth:
+    <<: *app
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+      args:
+        JAR_FILE: mall-auth/target/mall-auth-1.0-SNAPSHOT.jar
+    image: mall/mall-auth:1.0-SNAPSHOT
+    container_name: mall-auth
+    ports:
+      - "8401:8401"
+    depends_on:
+      nacos-registry:
+        condition: service_healthy
+
+volumes:
+  db-data:
+  redis-data:
+  mongo-data:
+  rabbit-data:
+  es-data:
+  nacos-data:
+
+networks:
+  mall-net:
+    driver: bridge

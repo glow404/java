@@ -1,0 +1,16 @@
+.git
+.idea
+.workbuddy
+document
+deploy/es
+**/target/classes
+**/target/test-classes
+**/target/generated-sources
+**/target/generated-test-sources
+**/target/maven-status
+**/target/maven-archiver
+mall-demo
+mall-monitor
+mall-common
+mall-mbg
+mall-security

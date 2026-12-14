@@ -1,0 +1,27 @@
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+12:36:29.497 [main] INFO com.alibaba.nacos.plugin.auth.spi.client.ClientAuthPluginManager -- [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.impl.NacosClientAuthServiceImpl success.
+12:36:29.498 [main] INFO com.alibaba.nacos.plugin.auth.spi.client.ClientAuthPluginManager -- [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.ram.RamClientAuthServiceImpl success.
+12:36:31.986 [main] INFO com.alibaba.nacos.common.ability.AbstractAbilityControlManager -- Ready to get current node abilities...
+12:36:31.990 [main] INFO com.alibaba.nacos.common.ability.AbstractAbilityControlManager -- Ready to initialize current node abilities, support modes: [SDK_CLIENT]
+12:36:31.990 [main] INFO com.alibaba.nacos.common.ability.AbstractAbilityControlManager -- Initialize current abilities finish...
+12:36:31.991 [main] INFO com.alibaba.nacos.common.ability.discover.NacosAbilityManagerHolder -- [AbilityControlManager] Successfully initialize AbilityControlManager
+12:36:32.330 [main] ERROR org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter -- 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Config data resource 'NacosConfigDataResource{properties=NacosConfigProperties{serverAddr='localhost:8848', encode='null', group='DEFAULT_GROUP', prefix='null', fileExtension='yaml', timeout=3000, maxRetry='null', configLongPollTimeout='null', configRetryTime='null', enableRemoteSyncConfig=false, endpoint='null', namespace='null', accessKey='null', secretKey='null', ramRoleName='null', contextPath='null', clusterName='null', name='null'', shares=null, extensions=null, refreshEnabled=true}, optional=false, profiles=[Profiles@2c0f7678 active = '[dev]', default = '[default]', accepted = '[dev]'], config=NacosItemConfig{group='DEFAULT_GROUP', dataId='mall-admin-dev.yaml', suffix='yaml', refreshEnabled=true, preference=null}}' via location 'nacos:mall-admin-dev.yaml?refreshEnabled=true' does not exist
+
+Action:
+
+Check that the value 'nacos:mall-admin-dev.yaml?refreshEnabled=true' at class path resource [application-dev.yml] from mall-admin-1.0-SNAPSHOT.jar - 11:9 is correct, or prefix it with 'optional:'
+
+12:36:32.332 [Thread-9] INFO com.alibaba.nacos.common.notify.NotifyCenter -- [NotifyCenter] Start destroying Publisher
+12:36:32.332 [Thread-1] INFO com.alibaba.nacos.common.executor.ThreadPoolManager -- [ThreadPoolManager] Start destroying ThreadPool
+12:36:32.335 [Thread-7] INFO com.alibaba.nacos.common.http.HttpClientBeanHolder -- [HttpClientBeanHolder] Start destroying common HttpClient
+12:36:32.335 [Thread-9] INFO com.alibaba.nacos.common.notify.NotifyCenter -- [NotifyCenter] Completed destruction of Publisher
+12:36:32.335 [Thread-1] INFO com.alibaba.nacos.common.executor.ThreadPoolManager -- [ThreadPoolManager] Completed destruction of ThreadPool
+12:36:32.335 [Thread-7] INFO com.alibaba.nacos.common.http.HttpClientBeanHolder -- [HttpClientBeanHolder] Completed destruction of HttpClient

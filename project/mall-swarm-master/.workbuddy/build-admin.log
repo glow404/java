@@ -1,0 +1,229 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] mall-swarm                                                         [pom]
+[INFO] mall-common                                                        [jar]
+[INFO] mall-mbg                                                           [jar]
+[INFO] mall-admin                                                         [jar]
+[INFO] 
+[INFO] ---------------------< com.macro.mall:mall-swarm >----------------------
+[INFO] Building mall-swarm 1.0-SNAPSHOT                                   [1/4]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- install:3.1.4:install (default-install) @ mall-swarm ---
+[INFO] Installing C:\Users\ZYH\Desktop\backend\project\mall-swarm-master\pom.xml to C:\Users\ZYH\.m2\repository\com\macro\mall\mall-swarm\1.0-SNAPSHOT\mall-swarm-1.0-SNAPSHOT.pom
+[INFO] 
+[INFO] ---------------------< com.macro.mall:mall-common >---------------------
+[INFO] Building mall-common 1.0-SNAPSHOT                                  [2/4]
+[INFO]   from mall-common\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ mall-common ---
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ mall-common ---
+[INFO] Recompiling the module because of added or removed source files.
+[INFO] Compiling 15 source files with javac [debug parameters release 17] to target\classes
+[INFO] /C:/Users/ZYH/Desktop/backend/project/mall-swarm-master/mall-common/src/main/java/com/macro/mall/common/log/WebLogAspect.java: C:\Users\ZYH\Desktop\backend\project\mall-swarm-master\mall-common\src\main\java\com\macro\mall\common\log\WebLogAspect.java使用或覆盖了已过时的 API。
+[INFO] /C:/Users/ZYH/Desktop/backend/project/mall-swarm-master/mall-common/src/main/java/com/macro/mall/common/log/WebLogAspect.java: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ mall-common ---
+[INFO] skip non existing resourceDirectory C:\Users\ZYH\Desktop\backend\project\mall-swarm-master\mall-common\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ mall-common ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.5.5:test (default-test) @ mall-common ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ mall-common ---
+[INFO] Building jar: C:\Users\ZYH\Desktop\backend\project\mall-swarm-master\mall-common\target\mall-common-1.0-SNAPSHOT.jar
+[INFO] 
+[INFO] --- install:3.1.4:install (default-install) @ mall-common ---
+[INFO] Installing C:\Users\ZYH\Desktop\backend\project\mall-swarm-master\mall-common\pom.xml to C:\Users\ZYH\.m2\repository\com\macro\mall\mall-common\1.0-SNAPSHOT\mall-common-1.0-SNAPSHOT.pom
+[INFO] Installing C:\Users\ZYH\Desktop\backend\project\mall-swarm-master\mall-common\target\mall-common-1.0-SNAPSHOT.jar to C:\Users\ZYH\.m2\repository\com\macro\mall\mall-common\1.0-SNAPSHOT\mall-common-1.0-SNAPSHOT.jar
+[INFO] 
+[INFO] ----------------------< com.macro.mall:mall-mbg >-----------------------
+[INFO] Building mall-mbg 1.0-SNAPSHOT                                     [3/4]
+[INFO]   from mall-mbg\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ mall-mbg ---
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] Copying 78 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ mall-mbg ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 230 source files with javac [debug parameters release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ mall-mbg ---
+[INFO] skip non existing resourceDirectory C:\Users\ZYH\Desktop\backend\project\mall-swarm-master\mall-mbg\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ mall-mbg ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.5.5:test (default-test) @ mall-mbg ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ mall-mbg ---
+[INFO] Building jar: C:\Users\ZYH\Desktop\backend\project\mall-swarm-master\mall-mbg\target\mall-mbg-1.0-SNAPSHOT.jar
+[INFO] 
+[INFO] --- install:3.1.4:install (default-install) @ mall-mbg ---
+[INFO] Installing C:\Users\ZYH\Desktop\backend\project\mall-swarm-master\mall-mbg\pom.xml to C:\Users\ZYH\.m2\repository\com\macro\mall\mall-mbg\1.0-SNAPSHOT\mall-mbg-1.0-SNAPSHOT.pom
+[INFO] Installing C:\Users\ZYH\Desktop\backend\project\mall-swarm-master\mall-mbg\target\mall-mbg-1.0-SNAPSHOT.jar to C:\Users\ZYH\.m2\repository\com\macro\mall\mall-mbg\1.0-SNAPSHOT\mall-mbg-1.0-SNAPSHOT.jar
+[INFO] 
+[INFO] ---------------------< com.macro.mall:mall-admin >----------------------
+[INFO] Building mall-admin 1.0-SNAPSHOT                                   [4/4]
+[INFO]   from mall-admin\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ mall-admin ---
+[INFO] Copying 3 resources from src\main\resources to target\classes
+[INFO] Copying 23 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ mall-admin ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 153 source files with javac [debug parameters release 17] to target\classes
+[INFO] /C:/Users/ZYH/Desktop/backend/project/mall-swarm-master/mall-admin/src/main/java/com/macro/mall/config/OssConfig.java: 某些输入文件使用或覆盖了已过时的 API。
+[INFO] /C:/Users/ZYH/Desktop/backend/project/mall-swarm-master/mall-admin/src/main/java/com/macro/mall/config/OssConfig.java: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ mall-admin ---
+[INFO] skip non existing resourceDirectory C:\Users\ZYH\Desktop\backend\project\mall-swarm-master\mall-admin\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ mall-admin ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.5.5:test (default-test) @ mall-admin ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ mall-admin ---
+[INFO] Building jar: C:\Users\ZYH\Desktop\backend\project\mall-swarm-master\mall-admin\target\mall-admin-1.0-SNAPSHOT.jar
+[INFO] 
+[INFO] --- spring-boot:3.5.14:repackage (repackage) @ mall-admin ---
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/springframework/boot/spring-boot-buildpack-platform/3.5.14/spring-boot-buildpack-platform-3.5.14.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/springframework/boot/spring-boot-buildpack-platform/3.5.14/spring-boot-buildpack-platform-3.5.14.jar (324 kB at 509 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/springframework/boot/spring-boot-loader-tools/3.5.14/spring-boot-loader-tools-3.5.14.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/springframework/boot/spring-boot-loader-tools/3.5.14/spring-boot-loader-tools-3.5.14.jar (466 kB at 2.9 MB/s)
+[INFO] Replacing main artifact C:\Users\ZYH\Desktop\backend\project\mall-swarm-master\mall-admin\target\mall-admin-1.0-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\ZYH\Desktop\backend\project\mall-swarm-master\mall-admin\target\mall-admin-1.0-SNAPSHOT.jar.original
+[INFO] 
+[INFO] --- docker:0.45.1:build (build-image) @ mall-admin ---
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/github/jnr/jffi/1.3.11/jffi-1.3.11.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/github/jnr/jffi/1.3.11/jffi-1.3.11.jar (155 kB at 282 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/github/jnr/jffi/1.3.11/jffi-1.3.11-native.jar
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/github/jnr/jnr-unixsocket/0.38.19/jnr-unixsocket-0.38.19.jar
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/github/jnr/jnr-ffi/2.2.13/jnr-ffi-2.2.13.jar
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/ow2/asm/asm-commons/9.2/asm-commons-9.2.jar
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/ow2/asm/asm-analysis/9.2/asm-analysis-9.2.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/github/jnr/jffi/1.3.11/jffi-1.3.11-native.jar (965 kB at 2.3 MB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/ow2/asm/asm-tree/9.2/asm-tree-9.2.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/ow2/asm/asm-tree/9.2/asm-tree-9.2.jar (53 kB at 95 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/ow2/asm/asm-util/9.2/asm-util-9.2.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/ow2/asm/asm-commons/9.2/asm-commons-9.2.jar (73 kB at 120 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/github/jnr/jnr-a64asm/1.0.0/jnr-a64asm-1.0.0.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/ow2/asm/asm-analysis/9.2/asm-analysis-9.2.jar (34 kB at 50 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/github/jnr/jnr-x86asm/1.0.2/jnr-x86asm-1.0.2.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/ow2/asm/asm-util/9.2/asm-util-9.2.jar (85 kB at 122 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/github/jnr/jnr-constants/0.10.4/jnr-constants-0.10.4.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/github/jnr/jnr-a64asm/1.0.0/jnr-a64asm-1.0.0.jar (86 kB at 115 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/github/jnr/jnr-enxio/0.32.14/jnr-enxio-0.32.14.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/github/jnr/jnr-x86asm/1.0.2/jnr-x86asm-1.0.2.jar (220 kB at 272 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/github/jnr/jnr-posix/3.1.16/jnr-posix-3.1.16.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/github/jnr/jnr-ffi/2.2.13/jnr-ffi-2.2.13.jar (727 kB at 878 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/google/cloud/tools/jib-core/0.24.0/jib-core-0.24.0.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/github/jnr/jnr-posix/3.1.16/jnr-posix-3.1.16.jar (278 kB at 288 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/google/cloud/tools/jib-build-plan/0.4.0/jib-build-plan-0.4.0.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/github/jnr/jnr-constants/0.10.4/jnr-constants-0.10.4.jar (1.6 MB at 1.6 MB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/google/http-client/google-http-client/1.42.2/google-http-client-1.42.2.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/github/jnr/jnr-unixsocket/0.38.19/jnr-unixsocket-0.38.19.jar (48 kB at 44 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/io/opencensus/opencensus-api/0.31.1/opencensus-api-0.31.1.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/google/http-client/google-http-client/1.42.2/google-http-client-1.42.2.jar (293 kB at 257 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/io/grpc/grpc-context/1.27.2/grpc-context-1.27.2.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/io/opencensus/opencensus-api/0.31.1/opencensus-api-0.31.1.jar (355 kB at 295 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/io/opencensus/opencensus-contrib-http-util/0.31.1/opencensus-contrib-http-util-0.31.1.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/google/cloud/tools/jib-core/0.24.0/jib-core-0.24.0.jar (391 kB at 311 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/google/http-client/google-http-client-apache-v2/1.42.2/google-http-client-apache-v2-1.42.2.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/github/jnr/jnr-enxio/0.32.14/jnr-enxio-0.32.14.jar (34 kB at 25 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/google/auth/google-auth-library-oauth2-http/1.10.0/google-auth-library-oauth2-http-1.10.0.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/io/opencensus/opencensus-contrib-http-util/0.31.1/opencensus-contrib-http-util-0.31.1.jar (23 kB at 16 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/google/auto/value/auto-value-annotations/1.9/auto-value-annotations-1.9.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/google/cloud/tools/jib-build-plan/0.4.0/jib-build-plan-0.4.0.jar (25 kB at 16 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/google/auth/google-auth-library-credentials/1.10.0/google-auth-library-credentials-1.10.0.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/google/auth/google-auth-library-oauth2-http/1.10.0/google-auth-library-oauth2-http-1.10.0.jar (214 kB at 138 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/google/http-client/google-http-client-gson/1.42.2/google-http-client-gson-1.42.2.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/google/auth/google-auth-library-credentials/1.10.0/google-auth-library-credentials-1.10.0.jar (6.0 kB at 3.6 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/fasterxml/jackson/core/jackson-databind/2.15.0/jackson-databind-2.15.0.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/google/auto/value/auto-value-annotations/1.9/auto-value-annotations-1.9.jar (7.5 kB at 4.5 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/fasterxml/jackson/core/jackson-annotations/2.15.0/jackson-annotations-2.15.0.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/google/http-client/google-http-client-apache-v2/1.42.2/google-http-client-apache-v2-1.42.2.jar (11 kB at 6.0 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/fasterxml/jackson/core/jackson-core/2.15.0/jackson-core-2.15.0.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/io/grpc/grpc-context/1.27.2/grpc-context-1.27.2.jar (30 kB at 17 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.15.0/jackson-datatype-jsr310-2.15.0.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/google/http-client/google-http-client-gson/1.42.2/google-http-client-gson-1.42.2.jar (11 kB at 5.8 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/google/code/gson/gson/2.8.9/gson-2.8.9.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/fasterxml/jackson/core/jackson-annotations/2.15.0/jackson-annotations-2.15.0.jar (76 kB at 41 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/google/guava/guava/32.0.1-jre/guava-32.0.1-jre.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.15.0/jackson-datatype-jsr310-2.15.0.jar (123 kB at 62 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/checkerframework/checker-qual/3.33.0/checker-qual-3.33.0.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/fasterxml/jackson/core/jackson-databind/2.15.0/jackson-databind-2.15.0.jar (1.6 MB at 815 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/google/errorprone/error_prone_annotations/2.18.0/error_prone_annotations-2.18.0.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/google/code/gson/gson/2.8.9/gson-2.8.9.jar (258 kB at 128 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/com/google/j2objc/j2objc-annotations/2.8/j2objc-annotations-2.8.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/fasterxml/jackson/core/jackson-core/2.15.0/jackson-core-2.15.0.jar (543 kB at 254 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/net/jodah/failsafe/2.4.0/failsafe-2.4.0.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/checkerframework/checker-qual/3.33.0/checker-qual-3.33.0.jar (224 kB at 101 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/commons/commons-lang3/3.6/commons-lang3-3.6.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/net/jodah/failsafe/2.4.0/failsafe-2.4.0.jar (95 kB at 41 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/commons/commons-text/1.1/commons-text-1.1.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/google/guava/guava/32.0.1-jre/guava-32.0.1-jre.jar (3.0 MB at 1.3 MB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/maven/plugins/maven-assembly-plugin/3.1.0/maven-assembly-plugin-3.1.0.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/google/j2objc/j2objc-annotations/2.8/j2objc-annotations-2.8.jar (9.3 kB at 3.9 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/maven/shared/maven-artifact-transfer/0.9.0/maven-artifact-transfer-0.9.0.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/maven/plugins/maven-assembly-plugin/3.1.0/maven-assembly-plugin-3.1.0.jar (241 kB at 97 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/codehaus/plexus/plexus-archiver/3.5/plexus-archiver-3.5.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/com/google/errorprone/error_prone_annotations/2.18.0/error_prone_annotations-2.18.0.jar (16 kB at 6.5 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/tukaani/xz/1.6/xz-1.6.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/maven/shared/maven-artifact-transfer/0.9.0/maven-artifact-transfer-0.9.0.jar (123 kB at 49 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/codehaus/plexus/plexus-io/3.0.0/plexus-io-3.0.0.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/commons/commons-lang3/3.6/commons-lang3-3.6.jar (495 kB at 191 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/maven/maven-archiver/3.2.0/maven-archiver-3.2.0.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/tukaani/xz/1.6/xz-1.6.jar (103 kB at 40 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/bouncycastle/bcpkix-jdk15on/1.65/bcpkix-jdk15on-1.65.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/codehaus/plexus/plexus-archiver/3.5/plexus-archiver-3.5.jar (187 kB at 71 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/bouncycastle/bcprov-jdk15on/1.65/bcprov-jdk15on-1.65.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/commons/commons-text/1.1/commons-text-1.1.jar (129 kB at 47 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/fusesource/jansi/jansi/1.16/jansi-1.16.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/maven/maven-archiver/3.2.0/maven-archiver-3.2.0.jar (24 kB at 8.3 kB/s)
+[INFO] Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/yaml/snakeyaml/1.32/snakeyaml-1.32.jar
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/fusesource/jansi/jansi/1.16/jansi-1.16.jar (256 kB at 88 kB/s)
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/codehaus/plexus/plexus-io/3.0.0/plexus-io-3.0.0.jar (74 kB at 25 kB/s)
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/bouncycastle/bcpkix-jdk15on/1.65/bcpkix-jdk15on-1.65.jar (879 kB at 293 kB/s)
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/yaml/snakeyaml/1.32/snakeyaml-1.32.jar (332 kB at 109 kB/s)
+[INFO] Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/bouncycastle/bcprov-jdk15on/1.65/bcprov-jdk15on-1.65.jar (4.5 MB at 1.3 MB/s)
+[ERROR] DOCKER> Cannot create docker access object  [192.168.3.101:2375 failed to respond]
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for mall-swarm 1.0-SNAPSHOT:
+[INFO] 
+[INFO] mall-swarm ......................................... SUCCESS [  0.662 s]
+[INFO] mall-common ........................................ SUCCESS [ 17.366 s]
+[INFO] mall-mbg ........................................... SUCCESS [ 26.783 s]
+[INFO] mall-admin ......................................... FAILURE [ 54.782 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:41 min
+[INFO] Finished at: 2026-11-22T12:24:27+08:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal io.fabric8:docker-maven-plugin:0.45.1:build (build-image) on project mall-admin: Cannot create docker access object: 192.168.3.101:2375 failed to respond -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
+[ERROR] 
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :mall-admin

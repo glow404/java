@@ -1,0 +1,316 @@
+ Image mall/elasticsearch-ik:7.17.3 Building 
+ Image mall/mall-auth:1.0-SNAPSHOT Building 
+ Image mall/mall-portal:1.0-SNAPSHOT Building 
+ Image mall/mall-admin:1.0-SNAPSHOT Building 
+ Image mall/mall-gateway:1.0-SNAPSHOT Building 
+ Image mall/mall-search:1.0-SNAPSHOT Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 3.66kB 0.0s done
+#1 DONE 0.0s
+
+#2 [mall-gateway internal] load build definition from Dockerfile
+#2 transferring dockerfile: 595B 0.0s done
+#2 DONE 0.1s
+
+#3 [es internal] load build definition from Dockerfile
+#3 transferring dockerfile: 199B done
+#3 DONE 0.1s
+
+#4 [mall-search internal] load metadata for docker.io/library/eclipse-temurin:17-jre
+#4 DONE 0.0s
+
+#5 [es internal] load metadata for docker.io/library/elasticsearch:7.17.3
+#5 DONE 0.0s
+
+#6 [es internal] load .dockerignore
+#6 transferring context: 2B done
+#6 DONE 0.0s
+
+#7 [mall-admin internal] load .dockerignore
+#7 transferring context: 291B done
+#7 DONE 0.0s
+
+#8 [mall-search internal] load build context
+#8 DONE 0.0s
+
+#9 [mall-gateway internal] load build context
+#9 DONE 0.0s
+
+#10 [mall-portal internal] load build context
+#10 DONE 0.0s
+
+#11 [mall-auth internal] load build context
+#11 DONE 0.0s
+
+#12 [mall-admin internal] load build context
+#12 DONE 0.0s
+
+#13 [mall-admin 1/4] FROM docker.io/library/eclipse-temurin:17-jre@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f
+#13 resolve docker.io/library/eclipse-temurin:17-jre@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f
+#13 resolve docker.io/library/eclipse-temurin:17-jre@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f 0.0s done
+#13 extracting sha256:517b871c26eac1b24d47992388bcc20e2afba3643a89e8c4a3921bfa5e1d1d28
+#13 ...
+
+#14 [es internal] load build context
+#14 transferring context: 9.88MB 0.7s done
+#14 DONE 0.7s
+
+#12 [mall-admin internal] load build context
+#12 ...
+
+#13 [mall-admin 1/4] FROM docker.io/library/eclipse-temurin:17-jre@sha256:541b08fc7f494edf14e436ff6bfb55767e4a115c87bfc547b8c5de957b58737f
+#13 extracting sha256:517b871c26eac1b24d47992388bcc20e2afba3643a89e8c4a3921bfa5e1d1d28 3.5s done
+#13 extracting sha256:96aae9022e0e1b310a415e7c2ff1b435d853e8eabb2711cc70f4ad4010cc81b7 0.0s done
+#13 extracting sha256:522f6aedf535a2624394396fd6086bbf820eacf7df161d44ec49787fc6b08004 1.5s done
+#13 extracting sha256:d15c844d90ee692294b9bde4ed01abf4f4c8ff0235d6b2689a9bf506d18c6143
+#13 extracting sha256:d15c844d90ee692294b9bde4ed01abf4f4c8ff0235d6b2689a9bf506d18c6143 1.5s done
+#13 extracting sha256:376b3b5df9dd3eedf00e44364f9f7c16cd38ffa71a9c20261f9bb9b52c1ff501 0.0s done
+#13 extracting sha256:33db05a8da6d70cfc877d5e1fe3c6945d38ae601f3f38adca6be745639473051 0.0s done
+#13 DONE 7.1s
+
+#15 [mall-portal 2/4] WORKDIR /app
+#15 ...
+
+#16 [es 1/2] FROM docker.io/library/elasticsearch:7.17.3@sha256:5e6ac15bf6a57c42fa702a647c13749b1249c89e59be8f654f61a3feade9dc47
+#16 resolve docker.io/library/elasticsearch:7.17.3@sha256:5e6ac15bf6a57c42fa702a647c13749b1249c89e59be8f654f61a3feade9dc47 0.1s done
+#16 extracting sha256:e0b25ef516347a097d75f8aea6bc0f42a4e8e70b057e84d85098d51f96d458f9 1.9s done
+#16 extracting sha256:0ed156f90b4db47dbe9a6297ffc441368c59d70258e03dc4e629203d2c2f9925 0.6s done
+#16 extracting sha256:0b3c161c8ebdbb29cfea5b9f938a7504f364ad66aabd34a3b5c310bb52b94888 0.0s done
+#16 extracting sha256:157de9ee3c7a470bff0bf66ece81d394da05bf211b843a73f2cf04e6301e4abb 4.7s done
+#16 extracting sha256:eea187b8272b73ab6b6d819f9967de71f2720589fe2cf5ae4ca8183a23bbb4bf 0.0s done
+#16 extracting sha256:a04594f99bf2efd369ef4b3a73cde25f3d50f638571145fed10a7c8deafc1f84 0.0s done
+#16 extracting sha256:c88cab9df767c378fa6634b7685dce04b1fa10a75797e958843181189a2b7885 0.1s done
+#16 extracting sha256:b95579404185a842323a0e7ea7d2849e7f911a11959344e5e1a70805059e267e 0.1s done
+#16 DONE 8.0s
+
+#16 [es 1/2] FROM docker.io/library/elasticsearch:7.17.3@sha256:5e6ac15bf6a57c42fa702a647c13749b1249c89e59be8f654f61a3feade9dc47
+#16 extracting sha256:3da4afe05b7ab95d3b853c99d631aae19134116175c157792cc7edc5fa95758c 0.1s done
+#16 DONE 8.1s
+
+#17 [es 2/2] COPY ik /usr/share/elasticsearch/plugins/ik
+#17 DONE 1.1s
+
+#15 [mall-gateway 2/4] WORKDIR /app
+#15 DONE 2.1s
+
+#18 [es] exporting to image
+#18 exporting layers
+#18 ...
+
+#8 [mall-search internal] load build context
+#8 transferring context: 28.68MB 9.9s
+#8 ...
+
+#11 [mall-auth internal] load build context
+#11 ...
+
+#10 [mall-portal internal] load build context
+#10 ...
+
+#9 [mall-gateway internal] load build context
+#9 ...
+
+#10 [mall-portal internal] load build context
+#10 ...
+
+#18 [es] exporting to image
+#18 exporting layers 1.3s done
+#18 exporting manifest sha256:ecbb209c4e73baadf9b7f5440e22ca3cdcadbad91be251962a7de4b4c75a3f96 0.0s done
+#18 exporting config sha256:55b1806c99bf4610b23972a80984896422d7af2da6044bc1b23369536d039518 0.0s done
+#18 exporting attestation manifest sha256:332185d4ee9d67d0642e3c3768197362a4c74f60fcd638068b9a1949c4f75cc8 0.0s done
+#18 exporting manifest list sha256:92cdc0b720f7c77790ca203313191b8aecddef6a02f23ccc2bddb7b9190b29b7 0.0s done
+#18 naming to docker.io/mall/elasticsearch-ik:7.17.3 done
+#18 unpacking to docker.io/mall/elasticsearch-ik:7.17.3 0.1s done
+#18 DONE 1.7s
+
+#10 [mall-portal internal] load build context
+#10 ...
+
+#19 [es] resolving provenance for metadata file
+#19 DONE 0.1s
+
+#10 [mall-portal internal] load build context
+#10 transferring context: 47.66MB 15.0s
+#10 ...
+
+#12 [mall-admin internal] load build context
+#12 ...
+
+#10 [mall-portal internal] load build context
+#10 transferring context: 68.47MB 20.1s
+#10 ...
+
+#8 [mall-search internal] load build context
+#8 ...
+
+#10 [mall-portal internal] load build context
+#10 ...
+
+#11 [mall-auth internal] load build context
+#11 ...
+
+#9 [mall-gateway internal] load build context
+#9 ...
+
+#11 [mall-auth internal] load build context
+#11 transferring context: 77.97MB 22.0s done
+#11 DONE 22.2s
+
+#20 [mall-auth 3/4] COPY mall-auth/target/mall-auth-1.0-SNAPSHOT.jar /app/app.jar
+#20 DONE 0.6s
+
+#21 [mall-auth 4/4] RUN mkdir -p /var/logs
+#21 DONE 0.7s
+
+#22 [mall-auth] exporting to image
+#22 exporting layers
+#22 ...
+
+#9 [mall-gateway internal] load build context
+#9 transferring context: 87.75MB 24.0s done
+#9 DONE 24.1s
+
+#8 [mall-search internal] load build context
+#8 ...
+
+#23 [mall-gateway 3/4] COPY mall-gateway/target/mall-gateway-1.0-SNAPSHOT.jar /app/app.jar
+#23 DONE 0.5s
+
+#8 [mall-search internal] load build context
+#8 ...
+
+#24 [mall-gateway 4/4] RUN mkdir -p /var/logs
+#24 DONE 0.8s
+
+#25 [mall-gateway] exporting to image
+#25 ...
+
+#12 [mall-admin internal] load build context
+#12 ...
+
+#8 [mall-search internal] load build context
+#8 transferring context: 103.96MB 27.5s done
+#8 DONE 27.6s
+
+#26 [mall-search 3/4] COPY mall-search/target/mall-search-1.0-SNAPSHOT.jar /app/app.jar
+#26 DONE 0.6s
+
+#27 [mall-search 4/4] RUN mkdir -p /var/logs
+#27 ...
+
+#12 [mall-admin internal] load build context
+#12 transferring context: 112.96MB 28.4s done
+#12 DONE 28.5s
+
+#22 [mall-auth] exporting to image
+#22 exporting layers 5.1s done
+#22 exporting manifest sha256:4c78acfad53c75409dd1c08c9fc372479f8a35860190d0ae17343469785e9220 0.0s done
+#22 exporting config sha256:ec3744488a7b36027fc0339a3943058602e74e453bdde522f9695a78c6581166 0.1s done
+#22 exporting attestation manifest sha256:84461c2e014afa35b5dd6fdada4e877f7e2c3908cdcb6854bf3bdc5e49599bd7
+#22 ...
+
+#27 [mall-search 4/4] RUN mkdir -p /var/logs
+#27 DONE 0.5s
+
+#22 [mall-auth] exporting to image
+#22 exporting attestation manifest sha256:84461c2e014afa35b5dd6fdada4e877f7e2c3908cdcb6854bf3bdc5e49599bd7 0.0s done
+#22 exporting manifest list sha256:9a4e564f78ccc37ebf401af47f0888f83c341e476b0d1a40a37b863fa135dc38 0.0s done
+#22 naming to docker.io/mall/mall-auth:1.0-SNAPSHOT done
+#22 unpacking to docker.io/mall/mall-auth:1.0-SNAPSHOT
+#22 ...
+
+#28 [mall-admin 3/4] COPY mall-admin/target/mall-admin-1.0-SNAPSHOT.jar /app/app.jar
+#28 DONE 0.5s
+
+#10 [mall-portal internal] load build context
+#10 ...
+
+#22 [mall-auth] exporting to image
+#22 unpacking to docker.io/mall/mall-auth:1.0-SNAPSHOT 0.8s done
+#22 DONE 6.1s
+
+#10 [mall-portal internal] load build context
+#10 ...
+
+#29 [mall-admin 4/4] RUN mkdir -p /var/logs
+#29 DONE 0.6s
+
+#10 [mall-portal internal] load build context
+#10 ...
+
+#30 [mall-auth] resolving provenance for metadata file
+#30 DONE 0.0s
+
+#10 [mall-portal internal] load build context
+#10 transferring context: 150.54MB 30.9s done
+#10 DONE 31.0s
+
+#31 [mall-portal 3/4] COPY mall-portal/target/mall-portal-1.0-SNAPSHOT.jar /app/app.jar
+#31 DONE 0.5s
+
+#25 [mall-gateway] exporting to image
+#25 exporting layers 5.9s done
+#25 exporting manifest sha256:6d82b8a4ed37140fe89a050f49c8faee9f3c2c360f6e9ae2c126449352aba90d 0.0s done
+#25 exporting config sha256:d1eadd108873c64f13eff9e7efc8473850e5b06f23304b15aecae9a62ce86f6c 0.0s done
+#25 exporting attestation manifest sha256:a38e26cadd0dd409454af8634282f4f5d0d7ba89f7f385198ba2ca5e44901d64 0.0s done
+#25 exporting manifest list sha256:14b5b5efcd6add8481abfa8b61bf91355b22ac26708370ff211e44deed65a2f8 0.0s done
+#25 naming to docker.io/mall/mall-gateway:1.0-SNAPSHOT done
+#25 unpacking to docker.io/mall/mall-gateway:1.0-SNAPSHOT
+#25 unpacking to docker.io/mall/mall-gateway:1.0-SNAPSHOT 0.5s done
+#25 DONE 6.5s
+
+#32 [mall-portal 4/4] RUN mkdir -p /var/logs
+#32 DONE 0.5s
+
+#33 [mall-gateway] resolving provenance for metadata file
+#33 DONE 0.0s
+
+#34 [mall-portal] exporting to image
+#34 ...
+
+#35 [mall-search] exporting to image
+#35 exporting layers 5.1s done
+#35 exporting manifest sha256:20c0138844aebbecd48cf79e7a3bf944e6376695bdc0da1204acbe8ab73d8350 0.0s done
+#35 exporting config sha256:7e97b79aa943c1f9eafc8cff06643579edbc819f73b2ebd6f0733b3c508a6267 0.0s done
+#35 exporting attestation manifest sha256:6e5eb09992797a86df6e101024021e4c945cb9e24ae1d2f7f48d5a2d94d142c1 0.0s done
+#35 exporting manifest list sha256:9a477dde1cb218cee2acb7054364ec63786dd074f53ccc4d2499987b99c4face 0.0s done
+#35 naming to docker.io/mall/mall-search:1.0-SNAPSHOT done
+#35 unpacking to docker.io/mall/mall-search:1.0-SNAPSHOT 0.6s done
+#35 DONE 5.9s
+
+#36 [mall-search] resolving provenance for metadata file
+#36 DONE 0.0s
+
+#37 [mall-admin] exporting to image
+#37 exporting layers 4.7s done
+#37 exporting manifest sha256:9f728a1828133103fbe62620ba92aa0b0cfb2cb43c5b70069b78e3bf41942ff1 0.0s done
+#37 exporting config sha256:087acedc70fba098975693e6fad83e0469fdacd68c9b722ee77b3ee8044944a0 0.0s done
+#37 exporting attestation manifest sha256:7f6ff5f4afc739aea33437f4376e0403a67062a62198195690d38c7bca813f4e 0.0s done
+#37 exporting manifest list sha256:a1bdfc7dfe50fc08b57cd5c03308b237404b22fe4e2ab5051a37cb3e8bb30657 0.1s done
+#37 naming to docker.io/mall/mall-admin:1.0-SNAPSHOT 0.0s done
+#37 unpacking to docker.io/mall/mall-admin:1.0-SNAPSHOT
+#37 unpacking to docker.io/mall/mall-admin:1.0-SNAPSHOT 0.7s done
+#37 DONE 5.6s
+
+#38 [mall-admin] resolving provenance for metadata file
+#38 DONE 0.0s
+
+#34 [mall-portal] exporting to image
+#34 exporting layers 5.1s done
+#34 exporting manifest sha256:ca9338a97d4b067dd4d916e8ea73e65fba0301617c672f72d43434e0b86c7c46 0.0s done
+#34 exporting config sha256:411e9877456fe22565555aef9c9add885578048085c606ed79c7dec33febf6d8 0.0s done
+#34 exporting attestation manifest sha256:6ccfccfee946ce34f039023d83e77ecc83e3cbe83c57902f2c3e0b9f2c58c57b 0.0s done
+#34 exporting manifest list sha256:e3c4b4111f9e884e886f441e83c596688e6ac6e5607fb8a93be7b80d9af8e9c1 0.0s done
+#34 naming to docker.io/mall/mall-portal:1.0-SNAPSHOT done
+#34 unpacking to docker.io/mall/mall-portal:1.0-SNAPSHOT
+#34 unpacking to docker.io/mall/mall-portal:1.0-SNAPSHOT 0.5s done
+#34 DONE 5.7s
+
+#39 [mall-portal] resolving provenance for metadata file
+#39 DONE 0.0s
+ Image mall/mall-gateway:1.0-SNAPSHOT Built 
+ Image mall/mall-portal:1.0-SNAPSHOT Built 
+ Image mall/mall-search:1.0-SNAPSHOT Built 
+ Image mall/mall-admin:1.0-SNAPSHOT Built 
+ Image mall/mall-auth:1.0-SNAPSHOT Built 
+ Image mall/elasticsearch-ik:7.17.3 Built 

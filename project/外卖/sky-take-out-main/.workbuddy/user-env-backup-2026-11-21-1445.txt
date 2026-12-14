@@ -1,0 +1,16 @@
+﻿CLAUDE_CODE_GIT_BASH_PATH=C:\Users\ZYH\AppData\Local\Microsoft\WindowsApps\bash.exe
+DataGrip=C:\Program Files\JetBrains\DataGrip 2026.2.4\bin
+IntelliJ IDEA=D:\Program Files\JetBrains\IntelliJ IDEA 2026.2.1\bin
+JAVA_HOME=C:\Java_environment\jdk-17.0.1
+MAVEN_HOME=C:\Java_environment\apache-maven-3.9.16
+MYSQL_HOME=C:\Program Files\MySQL\MySQL Server 8.4
+MYSQL_ROOT_PASSWORD=Root-7c7be6db697b42eb94d2d25f72b3bcd5
+NODE_OPTIONS=--dns-result-order=ipv4first
+OneDrive=C:\Users\ZYH\OneDrive
+Path=C:\Users\ZYH\AppData\Local\Author Software\nvm;D:\Users\ZYH\AppData\Local\Author Software\nvm\.nodejs;C:\Users\ZYH\AppData\Local\Redis\Redis-8.10.0-Windows-x64-msys2;C:\Program Files\MySQL\MySQL Server 8.4\bin;C:\Java_environment\apache-maven-3.9.16\bin;C:\Java_environment\jdk-17.0.1\bin;c:\Users\ZYH\AppData\Local\Programs\Trae CN\bin;C:\Users\ZYH\AppData\Local\Microsoft\WindowsApps;D:\Program Files\JetBrains\PyCharm 2025.3.1.1\bin;D:\Users\ZYH\AppData\Local\Programs\Microsoft VS Code\bin;D:\Program Files\JetBrains\IntelliJ IDEA 2025.3.1.1\bin;D:\Users\ZYH\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\ZYH\AppData\Local\Python\bin;C:\Program Files\JetBrains\DataGrip 2026.2.4\bin;D:\Program Files\JetBrains\IntelliJ IDEA 2026.2.1\bin;C:\Users\ZYH\AppData\Local\Microsoft\WinGet\Links
+PyCharm=D:\Program Files\JetBrains\PyCharm 2025.3.1.1\bin
+REDIS_HOME=C:\Users\ZYH\AppData\Local\Redis\Redis-8.10.0-Windows-x64-msys2
+SKY_DB_PASSWORD=Sky-da502f1ab46b45b1be467e6cabfe4e6c
+SKY_DB_USERNAME=sky_app
+TEMP=C:\Users\ZYH\AppData\Local\Temp
+TMP=C:\Users\ZYH\AppData\Local\Temp

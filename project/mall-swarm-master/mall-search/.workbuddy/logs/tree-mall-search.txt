@@ -1,0 +1,11 @@
+com.macro.mall:mall-search:jar:1.0-SNAPSHOT
++- com.alibaba.cloud:spring-cloud-starter-alibaba-nacos-discovery:jar:2025.0.0.0:compile
+|  +- com.alibaba.cloud:spring-cloud-alibaba-commons:jar:2025.0.0.0:compile
+|  \- com.alibaba.nacos:nacos-client:jar:3.0.3:compile
+|     +- com.alibaba.nacos:nacos-client-basic:jar:3.0.3:compile
+|     |  \- com.alibaba.nacos:nacos-auth-plugin:jar:3.0.3:compile
+|     +- com.alibaba.nacos:nacos-encryption-plugin:jar:3.0.3:compile
+|     +- com.alibaba.nacos:logback-adapter:jar:1.1.4:compile
+|     \- com.alibaba.nacos:nacos-log4j2-adapter:jar:3.0.3:compile
+\- com.alibaba.cloud:spring-cloud-starter-alibaba-nacos-config:jar:2025.0.0.0:compile
+   \- com.alibaba.cloud:spring-alibaba-nacos-config:jar:2025.0.0.0:compile
