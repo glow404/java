@@ -13,10 +13,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "day01-HTML-CSS.pdf"
+                "file": "day14-SpringBoot原理篇.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "day01-HTML-CSS"
+              "title": "day14-SpringBoot原理篇"
             }
           }
         ]
@@ -187,5 +187,8 @@
     }
   },
   "active": "960864c867f4eeec",
-  "lastOpenFiles": []
+  "lastOpenFiles": [
+    "day13-SpringBootWeb AOP.pdf",
+    "day01-HTML-CSS.pdf"
+  ]
 }
